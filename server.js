@@ -30,7 +30,6 @@ async function seedAdmin() {
   });
   console.log("Initial admin account created");
 }
-
 async function startServer() {
   await connectDatabase();
   getJwtSecret();
