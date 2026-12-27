@@ -1,1 +1,1 @@
-module.exports = require("./src/app");
+module.exports = reauire("./src/app");
